@@ -1,0 +1,29 @@
+name: fetch-stock
+on:
+  push:
+    paths: ['stock/requests.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download listed free stock files
+        run: |
+          mkdir -p stock/files
+          while read -r name url; do
+            [ -z "$name" ] && continue
+            case "$name" in \#*) continue;; esac
+            [ -f "stock/files/$name" ] && continue
+            curl -fsSL -A "Mozilla/5.0" -o "stock/files/$name" "$url" || echo "FAIL $name"
+          done < stock/requests.txt
+          ls -la stock/files
+      - name: Commit
+        run: |
+          git config user.name dasongtax
+          git config user.email dasongtax@gmail.com
+          git add stock/files
+          git diff --cached --quiet || git commit -m "Add fetched free stock files"
+          git push
