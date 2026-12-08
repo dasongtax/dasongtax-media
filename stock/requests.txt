@@ -1,2 +1,12 @@
 # name url  (Pexels License: free commercial use, no attribution)
 test_barber_1813272.jpg https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&h=1920
+calc_desk_8292880.jpg https://images.pexels.com/photos/8292880/pexels-photo-8292880.jpeg?auto=compress&cs=tinysrgb&h=1920
+calc_cash_5849563.jpg https://images.pexels.com/photos/5849563/pexels-photo-5849563.jpeg?auto=compress&cs=tinysrgb&h=1920
+taxdocs_6929012.jpg https://images.pexels.com/photos/6929012/pexels-photo-6929012.jpeg?auto=compress&cs=tinysrgb&h=1920
+taxdocs_6928994.jpg https://images.pexels.com/photos/6928994/pexels-photo-6928994.jpeg?auto=compress&cs=tinysrgb&h=1920
+taxdocs_6929011.jpg https://images.pexels.com/photos/6929011/pexels-photo-6929011.jpeg?auto=compress&cs=tinysrgb&h=1920
+card_pos_2988232.jpg https://images.pexels.com/photos/2988232/pexels-photo-2988232.jpeg?auto=compress&cs=tinysrgb&h=1920
+pos_cash_3570246.jpg https://images.pexels.com/photos/3570246/pexels-photo-3570246.jpeg?auto=compress&cs=tinysrgb&h=1920
+pos_nfc_12935062.jpg https://images.pexels.com/photos/12935062/pexels-photo-12935062.jpeg?auto=compress&cs=tinysrgb&h=1920
+search_salon.html https://www.pexels.com/search/hair%20salon/?orientation=portrait
+search_salontools.html https://www.pexels.com/search/hairdresser%20tools/
